@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<!--
+  群音社 練團室預約 — 嵌入頁（用來去掉 Google Apps Script 的藍色提示橫幅）
+
+  用法：
+  1. 把下面 iframe 的 src 換成你的網頁應用「/exec」網址
+     （Apps Script → 部署 → 管理部署作業 → 複製那條 .../exec 的網址）。
+  2. 把這個檔案「改名為 index.html」，放到免費靜態空間（GitHub Pages 最簡單）。
+  3. 分享那個空間給你的網址（例如 https://你的帳號.github.io/你的repo/），
+     大家從這條開就不會看到藍色橫幅了。
+
+  注意：一定要用 /exec（正式版）不要用 /dev；後端 Code.gs 已含 ALLOWALL，不用改。
+-->
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, viewport-fit=cover">
+  <title>群音社 練團室預約</title>
+  <style>
+    html, body { margin: 0; height: 100%; background: #15141B; }
+    iframe { border: 0; position: fixed; inset: 0; width: 100%; height: 100%; }
+  </style>
+</head>
+<body>
+  <!-- ↓↓↓ 把 src 換成你的 /exec 網址 ↓↓↓ -->
+  <iframe
+    src="https://script.google.com/macros/s/AKfycbxcHx2sgZ5RLrq7TC5hryslrqzLmsh-nVhjDFVETNniZZgjuyksJte6Q8iLVq8ClYsRZA/exec"
+    allow="clipboard-write"
+    referrerpolicy="no-referrer-when-downgrade"></iframe>
+</body>
+</html>
